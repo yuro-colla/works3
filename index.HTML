@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的作品集</title>
+    <style> 
+/* ===== 全站基本設定 ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Microsoft JhengHei", sans-serif;
+  background-color: #fdf6f0; /* 奶油米色 */
+  color: #555;
+  line-height: 1.8;
+}
+
+/* ===== Header ===== */
+.site-header {
+  background-color: #b8d8d8; /* 馬卡龍藍綠 */
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.site-header h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #444;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #888;
+}
+
+/* ===== 主內容區塊共用 ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* ===== 首頁 ===== */
+.home img {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  border: 4px solid #f2c6c2; /* 馬卡龍粉 */
+}
+
+.home p {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* ===== 作品頁 ===== */
+.works {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.work-item {
+  background-color: #ffffff;
+  width: 260px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #f7d9c4; /* 馬卡龍橘 */
+  transition: transform 0.2s ease;
+}
+
+.work-item:hover {
+  transform: translateY(-5px);
+}
+
+.work-item img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.work-item h3 {
+  margin: 10px 0 5px;
+}
+
+/* ===== 關於我 ===== */
+.about {
+  text-align: center;
+}
+
+.about ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 300px;
+}
+
+.about li {
+  background-color: #e8cfc1; /* 馬卡龍杏 */
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #b8d8d8;
+  color: #444;
+}
+
+/* ===== 平板 ===== */
+@media screen and (max-width: 800px) {
+  main {
+    padding: 40px 15px;
+  }
+
+  .work-item {
+    width: 45%;
+  }
+}
+
+/* ===== 手機 ===== */
+@media screen and (max-width: 400px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .work-item {
+    width: 100%;
+  }
+
+.home img {
+  animation: fadeUp 1s ease-out;
+}
+}
+  
+</style>
+
+
+</head>
+<body>
+
+<header class="site-header">
+  <h1>我的個人作品集</h1>
+  <nav>
+    <a href="index.HTML">首頁</a>
+    <a href="works.HTML">作品</a>
+    <a href="about.HTML">關於我</a>
+  </nav>
+</header>
+
+<main class="home">
+  <img src="IMAGE/環球image.JPG" alt="個人代表照">
+
+  <p>
+    我是畢業於台南應用科技大學得學生，  
+    這個網站是我的個人作品集。
+  </p>
+</main>
+
+<footer>
+  四動3B 莊婷羽
+</footer>
+
+</body>
+</html>
+
+
